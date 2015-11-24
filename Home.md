@@ -1,0 +1,1 @@
+Welcome to the Wiki Site for Session Material for CoderDojo Dun Laoghaire. We are currently in the process of moving all of our session material over to GitHub and where relevant are revising the format in line with the Sushi format suggested by the CoderDojo Foundation (http://kata.coderdojo.com/wiki/Sushi)
